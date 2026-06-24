@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glossy Charms | Custom Resin Art</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#fff8fc;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#ffb6d9,#ffd6eb);
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    color:#8b3d62;
+}
+
+header p{
+    max-width:700px;
+    margin:15px auto;
+    font-size:1.1rem;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 28px;
+    background:#8b3d62;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#6f2f4f;
+}
+
+section{
+    padding:70px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+h2{
+    text-align:center;
+    color:#8b3d62;
+    margin-bottom:30px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.placeholder{
+    height:220px;
+    background:#ffe4f1;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#8b3d62;
+    font-weight:600;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.steps{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.step{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+form{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+input, textarea{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-family:inherit;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#8b3d62;
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#6f2f4f;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact a{
+    color:#8b3d62;
+    text-decoration:none;
+    font-weight:600;
+}
+
+footer{
+    background:#8b3d62;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Glossy Charms</h1>
+    <p>
+        Beautiful handmade resin creations made just for you.
+        Every piece is custom designed to match your style,
+        making each charm unique and personal.
+    </p>
+
+    <a href="#order" class="btn">Place an Order</a>
+</header>
+
+<section>
+    <h2>Our Custom Resin Art</h2>
+
+    <div class="gallery">
+        <div class="card">
+            <div class="placeholder">Custom Keychains</div>
+            <div class="card-content">
+                Personalized resin keychains with names, colours and charms.
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="placeholder">Custom Charms</div>
+            <div class="card-content">
+                Unique handmade resin charms designed to your preferences.
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="placeholder">Special Requests</div>
+            <div class="card-content">
+                Have an idea? We can create custom resin pieces just for you.
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>How Ordering Works</h2>
+
+    <div class="steps">
+        <div class="step">
+            <h3>1. Submit Your Design</h3>
+            <p>Tell us exactly what you'd like created.</p>
+        </div>
+
+        <div class="step">
+            <h3>2. We Confirm Details</h3>
+            <p>We'll discuss colours, names, glitter, charms and pricing.</p>
+        </div>
+
+        <div class="step">
+            <h3>3. Handmade For You</h3>
+            <p>Your resin art is carefully crafted and prepared.</p>
+        </div>
+    </div>
+</section>
+
+<section id="order">
+    <h2>Custom Order Form</h2>
+
+    <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <input type="tel" placeholder="Your Phone Number">
+
+        <textarea rows="6" placeholder="Describe your custom order..." required></textarea>
+
+        <button type="submit">Send Order Request</button>
+    </form>
+</section>
+
+<section class="contact">
+    <h2>Contact Glossy Charms</h2>
+
+    <p>
+        Instagram:
+        <a href="https://instagram.com/_glossycharms1" target="_blank">
+            @_glossycharms1
+        </a>
+    </p>
+
+    <br>
+
+    <p>
+        Phone:
+        <a href="tel:+447359455948">
+            +44 7359 455948
+        </a>
+    </p>
+</section>
+
+<footer>
+    © 2026 Glossy Charms • Handmade Custom Resin Art
+</footer>
+
+</body>
+</html>
